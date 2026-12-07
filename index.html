@@ -32,31 +32,30 @@
   </head>
   <body>
     <app-container>
-      <app-banner>BANNER</app-banner>
+      <app-banner><?start name="banner-top"><?end></app-banner>
       <header>
-        <app-logo>LOGO</app-logo>
-        <app-user>USER</app-user>
+        <app-logo><?start name="logo"><?end></app-logo>
+        <app-user><?start name="user"><?end></app-user>
       </header>
-      <nav>
-        <label>
-          NAV
-          <input type="radio" name="nav" />
-        </label>
-      </nav>
+      <nav><?start name="nav"><?end></nav>
       <main>
         <article tabindex="0">
-          <section></section>
+          <?start name="article">
+          <p>
+            Loading this page's content. If this message stays, this browser can't show this site yet.
+            It needs HTML streaming (<code>streamAppendHTMLUnsafe()</code>): Chrome or Edge 157 or later.
+            <a href="https://www.google.com/chrome/">Download the latest Chrome</a>
+          </p>
+          <?end>
         </article>
       </main>
-      <aside></aside>
+      <aside><section><?start name="aside"><?end></section></aside>
       <footer>
-        <app-legal>LEGAL</app-legal>
-        <app-version>VERSION</app-version>
+        <app-legal><?start name="legal"><?end></app-legal>
+        <app-version><?start name="version"><?end></app-version>
       </footer>
-      <app-banner>BANNER</app-banner>
-      <template></template>
+      <app-banner><?start name="banner-bottom"><?end></app-banner>
     </app-container>
-    <script type="module" src="https://autocss-com.github.io/cdn/assets/js/app.js"></script>
-    <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js");</script>
-</body>
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
 </html>
